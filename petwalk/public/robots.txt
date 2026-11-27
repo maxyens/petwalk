@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://petwalk.pe/sitemap-index.xml
